@@ -2,7 +2,7 @@
 
 This repository contains the analysis code used to produce the results reported in:
 
-> *Bayesian Recovery Trajectories Following Forced Sexual Experience: Healthcare Access and Social Support Among Women in Add Health* (manuscript under review)
+> *Bayesian Recovery Trajectories Following Forced Sexual Experience: Healthcare Access and Social Support Among Women
 
 The study uses data from the National Longitudinal Study of Adolescent to Adult Health (Add Health) to identify joint mental and physical health recovery trajectory classes among women with forced sexual experience, using identified Bayesian mixture modeling, and to test healthcare access and social connectedness as correlates of trajectory membership.
 
